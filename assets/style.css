@@ -36,11 +36,11 @@
   --link: #365f5b;
   /* buttons that open a file (PDF): a colour that the rest of the page does not use;
      the main file is solid, supplementary files a light tint of the same colour */
-  --file: #a87b2f;
-  --file-dark: #86601f;
-  --file-soft: #f3e7d0;
-  --file-soft-hover: #ead7b3;
-  --file-ink: #5f4314;
+  --file: #4f6d93;
+  --file-dark: #3a5576;
+  --file-soft: #e3e9f2;
+  --file-soft-hover: #d1dbe9;
+  --file-ink: #2d4462;
   --radius: 18px;
   --shadow: 0 12px 30px rgba(31, 36, 40, 0.06);
   --shadow-lift: 0 16px 36px rgba(31, 36, 40, 0.1);
@@ -113,7 +113,7 @@ a.card:hover .card-title, .card:has(.card-stretch:hover) .card-title { text-deco
 .card-cta { margin-top: 0.45rem; font-size: 0.95rem; font-weight: 700; color: var(--accent); }
 .card:has(.card-stretch[href$=".pdf"]) .card-cta {
   align-self: flex-start; justify-self: start; margin-top: 0.7rem; padding: 0.3rem 0.95rem; color: #fff; background: var(--file); border-radius: 999px;
-  box-shadow: 0 8px 18px rgba(110, 78, 20, 0.16);
+  box-shadow: 0 8px 18px rgba(45, 68, 98, 0.16);
 }
 .card:has(.card-stretch[href$=".pdf"]:hover) .card-cta { background: var(--file-dark); }
 .card-stretch::after { content: ""; position: absolute; inset: 0; z-index: 1; }
@@ -199,7 +199,7 @@ mjx-assistive-mml { height: 1px !important; }
 .report-cta {
   display: inline-flex; flex-wrap: wrap; align-items: baseline; gap: 0.1rem 0.7rem; padding: 0.62rem 1.3rem;
   color: #fff; background: var(--file); border: 1px solid var(--file); border-radius: 999px;
-  box-shadow: 0 10px 24px rgba(110, 78, 20, 0.18); text-decoration: none;
+  box-shadow: 0 10px 24px rgba(45, 68, 98, 0.18); text-decoration: none;
 }
 .report-cta:hover { color: #fff; background: var(--file-dark); border-color: var(--file-dark); text-decoration: none; }
 .report-cta-main { font-size: 1.05rem; font-weight: 700; }
@@ -209,7 +209,7 @@ mjx-assistive-mml { height: 1px !important; }
 .note-btn {
   flex: 1 1 13rem; display: flex; flex-direction: column; box-sizing: border-box; padding: 0.7rem 1rem;
   color: #fff; background: var(--file); border: 1px solid var(--file); border-radius: 16px;
-  box-shadow: 0 10px 24px rgba(110, 78, 20, 0.16); transition: background-color 0.16s ease, box-shadow 0.16s ease;
+  box-shadow: 0 10px 24px rgba(45, 68, 98, 0.16); transition: background-color 0.16s ease, box-shadow 0.16s ease;
 }
 .note-btn:hover { color: #fff; background: var(--file-dark); border-color: var(--file-dark); text-decoration: none; }
 .note-btn:not(.is-main) { color: var(--file-ink); background: var(--file-soft); border-color: var(--file); box-shadow: var(--shadow); }
@@ -342,7 +342,7 @@ mjx-assistive-mml { height: 1px !important; }
 .downloads { margin-top: 2.4rem; padding-top: 1.3rem; border-top: 1px solid var(--rule); }
 .download-link {
   display: inline-block; padding: 0.55rem 1.2rem; font-weight: 700; text-decoration: none;
-  color: #fff; background: var(--file); border: 1px solid var(--file); border-radius: 999px; box-shadow: 0 10px 24px rgba(110, 78, 20, 0.18);
+  color: #fff; background: var(--file); border: 1px solid var(--file); border-radius: 999px; box-shadow: 0 10px 24px rgba(45, 68, 98, 0.18);
 }
 .download-link:hover { color: #fff; background: var(--file-dark); border-color: var(--file-dark); text-decoration: none; }
 
