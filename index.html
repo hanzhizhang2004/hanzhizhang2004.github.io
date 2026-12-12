@@ -32,7 +32,7 @@
   background: #fff; border: 1px solid var(--rule); border-radius: 22px; box-shadow: var(--shadow);
 }
 .black-hole-gallery .image-link { display: block; overflow: hidden; background: #000; border-radius: 14px; }
-.black-hole-gallery img { display: block; width: 100%; height: auto; aspect-ratio: 1.2; object-fit: contain; }
+.black-hole-gallery img, .black-hole-gallery video { display: block; width: 100%; height: auto; aspect-ratio: 1.2; object-fit: contain; }
 .black-hole-gallery figcaption { padding: 0.85rem 0.45rem 0.2rem; font-size: 0.95rem; line-height: 1.45; }
 .black-hole-gallery h2 { font-size: 1.2rem; font-weight: 700; margin: 0 0 0.3rem; color: var(--accent); }
 .black-hole-gallery p { margin-bottom: 0.45rem; }
@@ -197,7 +197,7 @@
     </section>
     <section class="black-hole-gallery rise rise-3" aria-label="Black holes in simulation and observation">
       <figure>
-        <a class="image-link" href="https://svs.gsfc.nasa.gov/13326/" target="_blank" rel="noopener"><img src="assets/black-hole-disk.gif" alt="NASA simulation of a black hole's thin accretion disk, with its far side lensed above and below the dark shadow." width="1040" height="600" loading="lazy"></a>
+        <a class="image-link" href="https://svs.gsfc.nasa.gov/13326/" target="_blank" rel="noopener"><video src="assets/black-hole-disk.mp4" poster="assets/black-hole-disk-poster.jpg" width="1040" height="600" autoplay loop muted playsinline preload="metadata" aria-label="NASA simulation of a black hole's thin accretion disk, with its far side lensed above and below the dark shadow."><img src="assets/black-hole-disk.gif" alt="NASA simulation of a black hole's thin accretion disk, with its far side lensed above and below the dark shadow." width="1040" height="600" loading="lazy"></video></a>
         <figcaption>
           <h2>Light around a black hole</h2>
           <p>A simulated thin accretion disk around a non-rotating black hole. Gravitational lensing reveals the far side; relativistic beaming makes the approaching side brighter.</p>
